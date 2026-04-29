@@ -42,7 +42,7 @@ function App() {
             return (
               <figure key={item.sys.id} className="gallery-item">
                 <img src={url} alt={item.fields.imagetext ?? ''} />
-                <figcaption>{item.fields.imagetext}</figcaption>)
+                <figcaption>{item.fields.imagetext}</figcaption>
               </figure>
             )
           })}
